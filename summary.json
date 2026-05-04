@@ -1,0 +1,20 @@
+{
+  "Claude 3.5 Sonnet": {
+    "avg_latency_ms": 3227.81,
+    "avg_score": 6.53,
+    "avg_tokens": 69.89,
+    "avg_cost_usd": 0.0002
+  },
+  "GPT-4o Mini": {
+    "avg_latency_ms": 2893.76,
+    "avg_score": 7.17,
+    "avg_tokens": 86.17,
+    "avg_cost_usd": 0.0003
+  },
+  "Gemini 3 Flash": {
+    "avg_latency_ms": 4534.05,
+    "avg_score": 8.5,
+    "avg_tokens": 148.89,
+    "avg_cost_usd": 0.0004
+  }
+}
